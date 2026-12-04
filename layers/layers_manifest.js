@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"leaflet","projectTitle":"SEBARAN TUMBUHAN FMIPA","nextPermalink":2,"layers":[{"qgisId":"DataSurvey_fdbd72c5_dceb_42fb_af82_bf54dcb86207","permalink":"001","dataHash":"sha256:8d7976f0f22a3400032b268d6c0e4562ad37534fa6dc23a8f9991ecef3939b00","pbfHash":null,"pbfOptions":null,"outputKey":"DataSurvey_1"}]};
